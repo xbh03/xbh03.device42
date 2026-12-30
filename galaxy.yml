@@ -1,10 +1,10 @@
 namespace: xbh03
 name: device42
-version: 0.2.4
+version: 0.2.5
 readme: README.md
 
 authors:
-    - Francesco Zoino <f.zoino@atdatenschutz.ch>
+    - Francesco Zoino (xbh03)
 
 description: Ansible collection for Device42
 license:
