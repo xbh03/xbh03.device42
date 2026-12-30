@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5
+
+- Fixed IP address lookup when creating or updating IPAM addresses.
+
 ## 0.2.4
 
 - Published the collection under the `xbh03.device42` namespace.

@@ -255,7 +255,7 @@ def _extract_ip_id_from_response(response):
 
 
 def _find_existing_ip(helper, ipaddress, vrf_group_id=None, vrf_group=None):
-    payload = helper.d42_get_ips(ipaddress=ipaddress)
+    payload = helper.d42_get_ips(ip=ipaddress)
     entries = payload.get("ips", []) if isinstance(payload, dict) else []
     if not isinstance(entries, list):
         return None
